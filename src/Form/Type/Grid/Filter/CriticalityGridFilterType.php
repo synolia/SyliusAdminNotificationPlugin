@@ -12,7 +12,7 @@ use Symfony\Component\Form\FormBuilderInterface;
 final class CriticalityGridFilterType extends AbstractType
 {
     /**
-     * @inheritDoc
+     * {@inheritDoc}
      */
     public function buildForm(FormBuilderInterface $builder, array $options): void
     {

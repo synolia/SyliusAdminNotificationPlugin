@@ -25,7 +25,7 @@ final class AdminNotificationTransportFactory implements TransportFactoryInterfa
     }
 
     /**
-     * @inheritDoc
+     * {@inheritDoc}
      */
     public function create(Dsn $dsn): TransportInterface
     {
