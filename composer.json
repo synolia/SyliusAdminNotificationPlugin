@@ -9,7 +9,7 @@
     "description": "Admin notifications for Sylius.",
     "license": "EUPL-1.2",
     "require": {
-        "php": "^8.2",
+        "php": "^8.3",
         "ext-json": "*",
         "sylius/sylius": "^2.2",
         "symfony/cache": "^7.4 || ^8.0",
