@@ -51,6 +51,7 @@
     },
     "autoload-dev": {
         "psr-4": {
+            "Tests\\Synolia\\SyliusAdminNotificationPlugin\\TestApplication\\": "tests/TestApplication/src/",
             "Tests\\Synolia\\SyliusAdminNotificationPlugin\\": "tests/"
         }
     },
