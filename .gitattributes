@@ -3,7 +3,6 @@
 
 /.github export-ignore
 /assets export-ignore
-/bin export-ignore
 /ruleset export-ignore
 /tests export-ignore
 .gitattributes export-ignore
