@@ -29,10 +29,9 @@
         </table>
     </div>
 </div>
-{% if resource.context is not null
-    and (resource.context.content is defined and resource.context.content != '')
-    or (resource.context.html is defined and resource.context.html != '')
-%}
+{% set has_content = resource.context is not null and resource.context.content is defined and resource.context.content != '' %}
+{% set has_html = resource.context.html is defined and resource.context.html != '' %}
+{% if has_content or has_html %}
     <div class="card">
         <div class="card-header">
             <h2 class="card-title">{{ 'synolia_sylius_admin_notification.ui.context'|trans }}</h2>

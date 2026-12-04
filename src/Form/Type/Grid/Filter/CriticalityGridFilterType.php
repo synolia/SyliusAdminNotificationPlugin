@@ -29,7 +29,7 @@ final class CriticalityGridFilterType extends AbstractType
                     LogLevel::WARNING => LogLevel::WARNING,
                     LogLevel::NOTICE => LogLevel::NOTICE,
                 ],
-            ]
+            ],
         );
     }
 }

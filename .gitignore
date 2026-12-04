@@ -1,16 +1,16 @@
 /vendor/
-**/node_modules/
-**/.*cache
+/node_modules
 /composer.lock
+/var/
 
 /etc/build/*
 !/etc/build/.gitignore
 
-/tests/Application/
-/install/Application/*.local
+/.phpunit.result.cache
+/phpunit.xml
 
-/behat.yml
-/phpspec.yml
-**/.php-cs-fixer.cache
+/tests/TestApplication/.env.local
+/tests/TestApplication/.env.*.local
 
-/.idea
+# JetBrains IDE
+/.idea/
